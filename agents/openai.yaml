@@ -1,0 +1,4 @@
+interface:
+  display_name: "月度品牌私域大日历"
+  short_description: "为餐饮品牌生成固定栏目、月度私域大日历、活动建议及每日内容配置"
+  default_prompt: "使用 $siyu-calendar 根据品牌资料生成月度品牌私域大日历。"
