@@ -45,6 +45,11 @@ git clone https://github.com/jillhuangsy/siyu-calendar-skill.git ~/.codex/skills
 
 首次生成不会因资料不足暂停；缺失事实会标记为待确认。只有在用户明确确认大日历后，才会填充完整文案和每日内容配置。
 
+## 交付后的两步建议
+
+1. 登录 iCC Grow，将活动玩法形成可体验的活动链接。
+2. 直接在飞书表格的 `信息校准` Sheet 中补充信息，或在这里告诉我品牌资料，我会联动更新其余 Sheet。确认大日历后，再生成每日内容配置正文。
+
 ## 文件结构
 
 ```text
